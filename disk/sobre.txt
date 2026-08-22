@@ -1,0 +1,19 @@
+Sobre este projeto
+==================
+
+MicroOS nasceu como exercicio de sistemas operacionais:
+
+* boot Multiboot direto pelo QEMU (sem GRUB nem ISO)
+* kernel em C compilado pelo clang como cross-compiler ELF i386
+* PMM bitmap alimentado pelo mmap do Multiboot
+* paginacao x86 de dois niveis, heap kmalloc first-fit
+* processos ring 3 com troca de contexto via frames salvos
+* scheduler round-robin preemptivo (PIT a 100 Hz)
+* IPC por portas/mensagens copiadas pelo kernel
+* drivers e FS rodando FORA do kernel, em processos
+
+Cada modulo tem comentarios explicando as decisoes. Leia na
+seguinte ordem: boot/boot.S -> main.c -> pmm/vmm/heap ->
+task/ipc/syscall -> userspace/*.
+
+"Um kernel e apenas um programa que nunca termina."

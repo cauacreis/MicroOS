@@ -1,0 +1,13 @@
+MicroOS - microkernel educacional
+=================================
+
+Bem-vindo! Este sistema roda inteiramente sobre uma arquitetura
+de microkernel: o kernel so oferece paginacao, tarefas, IPC e
+syscalls. Todo o resto - teclado, sistema de arquivos, shell -
+sao processos comuns em ring 3 conversando por mensagens.
+
+Digite 'ajuda' para ver os comandos disponiveis.
+Use 'ls' para listar os arquivos deste "disco" em memoria.
+Use 'cat leia-me.txt' para reler este texto.
+
+Codigo-fonte: veja kernel/, userspace/ e tools/ no repositorio.

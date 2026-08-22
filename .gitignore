@@ -1,0 +1,13 @@
+# Artefatos de build
+build/
+
+# Logs de serial/dump gerados em execucoes
+*.log
+build/*.bin
+build/*.o
+build/*.elf
+build/*.img
+
+# Arquivos de sistema
+Thumbs.db
+.DS_Store
